@@ -1,0 +1,5 @@
+release/
+
+kicad_files/themis87h-backups/
+kicad_files/*bak
+kicad_files/*prl
