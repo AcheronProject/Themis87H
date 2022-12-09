@@ -1,0 +1,12 @@
+[submodule "kicad_files/libraries/acheron_Symbols"]
+	path = kicad_files/libraries/acheron_Symbols
+	url = git@github.com:AcheronProject/acheron_Symbols.git
+[submodule "kicad_files/libraries/acheron_MXH_metalrings.pretty"]
+	path = kicad_files/libraries/acheron_MXH_metalrings.pretty
+	url = git@github.com:AcheronProject/acheron_MXH_metalrings.pretty.git
+[submodule "kicad_files/libraries/acheron_Components.pretty"]
+	path = kicad_files/libraries/acheron_Components.pretty
+	url = git@github.com:AcheronProject/acheron_Components.pretty.git
+[submodule "kicad_files/libraries/acheron_Hardware.pretty"]
+	path = kicad_files/libraries/acheron_Hardware.pretty
+	url = git@github.com:AcheronProject/acheron_Hardware.pretty.git
