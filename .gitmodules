@@ -10,3 +10,6 @@
 [submodule "kicad_files/libraries/acheron_Hardware.pretty"]
 	path = kicad_files/libraries/acheron_Hardware.pretty
 	url = git@github.com:AcheronProject/acheron_Hardware.pretty.git
+[submodule "kicad_files/libraries/acheron_Connectors.pretty"]
+	path = kicad_files/libraries/acheron_Connectors.pretty
+	url = git@github.com:AcheronProject/acheron_Connectors.pretty.git
