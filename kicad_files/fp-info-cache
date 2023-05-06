@@ -1,4 +1,4 @@
-21894272657141389
+21895955995950112
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -90663,6 +90663,13 @@ Through hole pin header THT 1x14 2.54mm single row
 0
 14
 14
+acheron_Connectors
+PinHeader_1x15_P2.54mm_Vertical
+Through hole straight pin header, 1x14, 2.54mm pitch, single row
+Through hole pin header THT 1x14 2.54mm single row
+0
+12
+12
 acheron_Connectors
 PinHeader_1x16_P2.54mm_Vertical
 Through hole straight pin header, 1x14, 2.54mm pitch, single row
