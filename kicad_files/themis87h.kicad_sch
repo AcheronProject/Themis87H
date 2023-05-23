@@ -5,9 +5,9 @@
   (paper "A0")
 
   (title_block
-    (title "Apollo87H PCB schematic")
-    (date "2022-04-12")
-    (rev "v4.1.9")
+    (title "Themis87H PCB layout")
+    (date "2023-05-23")
+    (rev "v1.0.0")
     (company "Designed by Gondolindrim")
     (comment 1 "For the AcheronProject")
   )
@@ -5865,10 +5865,6 @@
   (text "HARD RESET" (at 861.06 37.465 0)
     (effects (font (size 7.62 7.62) (thickness 1.524) bold italic) (justify right bottom))
     (uuid 54f948f7-8382-49e6-ae0b-b01ce199b32b)
-  )
-  (text "SPOOKY PIN" (at 675.64 295.275 0)
-    (effects (font (size 1.27 1.27)) (justify right bottom))
-    (uuid 56afe7fb-9042-4a9f-9cb1-98305f25488f)
   )
   (text "MCU" (at 629.92 266.7 0)
     (effects (font (size 5.08 5.08)) (justify right bottom))
