@@ -7,7 +7,7 @@
   (title_block
     (title "Themis87H PCB layout")
     (date "2023-05-23")
-    (rev "v1.0.0")
+    (rev "v1.0.1")
     (company "Designed by Gondolindrim")
     (comment 1 "For the AcheronProject")
   )
@@ -13474,7 +13474,7 @@
     )
   )
 
-  (symbol (lib_id "Device:C_Small") (at 374.015 106.68 270) (unit 1)
+  (symbol (lib_id "Device:C_Small") (at 374.015 106.68 90) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 8f866760-ddb8-4666-8591-167c844583d4)
     (property "Reference" "C2" (at 374.015 102.235 90)
